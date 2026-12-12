@@ -17,7 +17,7 @@
 
 ### 🚀 Platforms I delivered end to end
 
-**[Restohub](https://restohub.net)** · headless commerce for a Canadian B2B hospitality supplier (~1,625 products)
+**[Restohub](https://restohub.net)** · headless commerce for a Canadian B2B hospitality supplier (5K+ products)
 - Moved a live WordPress/WooCommerce store to a **headless Next.js storefront** on Vercel, keeping WooCommerce as the commerce engine. Now live.
 - **Server layer in Next.js (Node.js):** a same-origin proxy for cart and checkout over the Store API, with httpOnly session cookies, server-only API keys and webhook-driven cache updates.
 - **Payments:** WooPayments and PayPal in the new headless checkout.
