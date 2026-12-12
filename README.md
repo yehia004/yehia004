@@ -36,8 +36,9 @@
 | **Installment & Inventory Platform** | Next.js · NestJS · PostgreSQL, built alone end to end for a retail store (private: client data under NDA) |
 | **Custom ERP Platform** | React.js · Express.js, full-stack ERP running locally as a desktop-style app (private) |
 | [Alandalus Exports](https://alandalus-export.com/) | Headless, SEO-ready corporate front-end |
-| [WoodlyMart](https://woodly.app/home/) | B2B e-commerce front-end |
-| [Pino's Pizzeria](https://pinospizzeriaa.com/) | Online ordering for a restaurant in Ismailia |
+| [WoodlyMart](https://woodly.app/home/) | B2B e-commerce in React: mobile-first catalog and checkout, PostHog + GA4 tracking. Built alone, live in production |
+| [Pino's Pizzeria](https://pinospizzeriaa.com/) | Online ordering for a well-known restaurant in Ismailia. Built alone, live in production |
+| [NOI Café](https://noi-eg.com/) | Custom WordPress theme, brand-story site. Built alone, live in production |
 | [Qirtas](https://qirtas-store.com/) | E-commerce with dynamic product filtering |
 | [GeekNova](https://geek-nova.vercel.app/) | My engineering blog (Next.js · MDX), with write-ups of real production work |
 
